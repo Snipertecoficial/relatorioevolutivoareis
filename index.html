@@ -500,7 +500,7 @@
     /* Cards das 8 Áreas com Leitura Escaneável (Checkmarks diretos) */
     .ba-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
       gap: 1.5rem;
       margin-block-end: 3.5rem;
     }
@@ -969,6 +969,13 @@
         color: #000 !important;
       }
     }
+
+    /* A barra fixa não cobre o título ao navegar pelo menu; no celular ela rola junto com a página. */
+    html { scroll-padding-top: 7rem; }
+    @media (max-width: 768px) {
+      .topbar { position: static; }
+      html { scroll-padding-top: 1rem; }
+    }
   </style>
 </head>
 <body>
@@ -980,12 +987,11 @@
         <span>Relatório Executivo de Evolução Tecnológica</span>
       </a>
       <nav class="nav-links" aria-label="Seções do relatório">
-        <a href="#espelho-contrato">Escopo Contratual</a>
-        <a href="#evolucao-areas">As 8 Áreas</a>
-        <a href="#entregas-detalhadas">Catálogo Completo</a>
-        <a href="#cronograma-deploys">Ciclos de Entrega</a>
-        <a href="#em-andamento">Em Andamento</a>
-        <a href="#proximos-passos">Próximas Etapas</a>
+        <a href="#ultimos-30-dias">Últimos 30 dias</a>
+        <a href="#retrospectiva">Retrospectiva</a>
+        <a href="#um-contrato">A parceria</a>
+        <a href="#em-andamento">2027</a>
+        <a href="#entregas-detalhadas">Histórico</a>
       </nav>
       <div class="nav-actions">
         <button type="button" class="btn" id="theme-toggle" aria-label="Alternar tema claro ou escuro">
@@ -999,381 +1005,231 @@
   </header>
 
   <main class="container" id="topo">
-    <!-- HERO EXECUTIVO -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-eyebrow">
-        ⚖️ PRESTAÇÃO DE CONTAS EXECUTIVA • SETEMBRO A NOVEMBRO DE 2026
+        ⚖️ RELATÓRIO DA PARCERIA • SETEMBRO A DEZEMBRO DE 2026
       </div>
       <h1 id="hero-title">
-        85 Dias de Evolução Contínua: Da Base Fundacional à Plataforma de Inteligência Jurídica Sob Medida da A.Reis Advogados.
+        Quatro meses de parceria. 392 entregas para a A.Reis Advogados.
       </h1>
       <p class="lead">
-        Apresentamos de forma simples, transparente e objetiva todas as novas funcionalidades, automações, integrações com tribunais e camadas de governança desenvolvidas pela <strong>Snipertec Tecnologia e Automação</strong> desde a assinatura do Contrato de Desenvolvimento Evolutivo.
+        A rotina do escritório muda, e o sistema acompanha. A <strong>Snipertec</strong> cuida de tudo: ouve a equipe, desenvolve, testa, publica e dá suporte. Só nos <strong>últimos 30 dias foram 92 entregas</strong>.
       </p>
 
-      <!-- Dados do Contrato Assinado -->
-      <div class="contract-strip" aria-label="Dados oficiais do contrato assinado">
-        <div class="contract-item">
-          <span>Início do Ciclo Evolutivo</span>
-          <strong>01 e 04 de Setembro de 2026 (Autentique)</strong>
-        </div>
-        <div class="contract-item">
-          <span>Signatários</span>
-          <strong>Dra. Angélica Reis &amp; Douglas Nogueira (Snipertec)</strong>
-        </div>
-        <div class="contract-item">
-          <span>Escopo Contratual (Cláusula 1ª)</span>
-          <strong>Novos Recursos Sob Demanda + APIs + Backups + Suporte</strong>
-        </div>
-        <div class="contract-item">
-          <span>Período Consolidado neste Relatório</span>
-          <strong>01/09/2026 a 24/11/2026 (239 PRs / 1.308 Commits)</strong>
-        </div>
-      </div>
-
-      <!-- Placar Geral (100% Auditado no Git e no Banco de Produção) -->
-      <div class="kpi-grid">
+      <div class="kpi-grid" aria-label="Números da parceria">
         <div class="kpi-card">
-          <div class="kpi-number">239</div>
-          <div class="kpi-title">Pacotes Publicados (PRs)</div>
-          <p class="kpi-desc">239 Pull Requests e 1.308 commits entregues em produção (até o PR #253) — média de quase 3 entregas por dia.</p>
+          <div class="kpi-number">392</div>
+          <div class="kpi-title">Entregas desde setembro</div>
+          <p class="kpi-desc">Recursos novos, melhorias, segurança e testes incorporados ao sistema.</p>
         </div>
         <div class="kpi-card">
-          <div class="kpi-number">140 Processos</div>
-          <div class="kpi-title">Sincronizados no Piloto Judit</div>
-          <p class="kpi-desc">Consultados direto no TJSP, TRT-2 e TRF-3: o robô trouxe automaticamente todo o histórico deles (14.800 movimentações, média de ~105 por processo).</p>
+          <div class="kpi-number">92</div>
+          <div class="kpi-title">Entregas em 30 dias</div>
+          <p class="kpi-desc">De 30/11 a 30/12, com 256 registros de desenvolvimento.</p>
         </div>
         <div class="kpi-card">
-          <div class="kpi-number">631</div>
-          <div class="kpi-title">Processos Padronizados</div>
-          <p class="kpi-desc">100% da carteira estruturada e conferida: 519 processos judiciais (CNJ) + 109 administrativos tributários importados da Receita.</p>
+          <div class="kpi-number">701</div>
+          <div class="kpi-title">Processos no sistema</div>
+          <p class="kpi-desc">70 a mais que no relatório de 24 de novembro.</p>
         </div>
         <div class="kpi-card">
-          <div class="kpi-number">16.090</div>
-          <div class="kpi-title">Testes Automatizados</div>
-          <p class="kpi-desc">Verificações automáticas que protegem a plataforma hoje (+8.120 novos testes criados durante o ciclo evolutivo).</p>
+          <div class="kpi-number">1.133</div>
+          <div class="kpi-title">Tarefas lançadas em dezembro</div>
+          <p class="kpi-desc">Tarefas, prazos e compromissos: 44% a mais que em novembro.</p>
         </div>
         <div class="kpi-card">
-          <div class="kpi-number">178 → 594</div>
-          <div class="kpi-title">Rotas 100% Blindadas</div>
-          <p class="kpi-desc">178 rotas atualizadas em novembro para validação ativa no banco a cada clique, cobrindo 100% das 594 rotas da API.</p>
+          <div class="kpi-number">12</div>
+          <div class="kpi-title">Pessoas usando em dezembro</div>
+          <p class="kpi-desc">A equipe do escritório trabalhando no mesmo lugar.</p>
         </div>
         <div class="kpi-card">
-          <div class="kpi-number">100%</div>
-          <div class="kpi-title">Deploys com Backup</div>
-          <p class="kpi-desc">Cópia integral do banco PostgreSQL realizada no servidor antes de cada atualização, com zero perda de dados.</p>
+          <div class="kpi-number">18.444</div>
+          <div class="kpi-title">Testes automáticos</div>
+          <p class="kpi-desc">Ajudam a manter tudo funcionando a cada mudança.</p>
         </div>
       </div>
     </section>
 
-    <!-- NOVO: ESPELHO DO CONTRATO ASSINADO X ENTREGAS REALIZADAS (LEITURA EM 30 SEGUNDOS) -->
+    <section class="contract-mirror" id="ultimos-30-dias" aria-labelledby="mes-title">
+      <div class="section-header" style="margin-block-end: 0.5rem;">
+        <span class="section-eyebrow">30/11 a 30/12/2026</span>
+        <h2 id="mes-title">O que entregamos nos últimos 30 dias</h2>
+        <p>As 92 entregas do período, organizadas por tema. Tudo o que está descrito aqui já está no sistema.</p>
+      </div>
+      <div class="mirror-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));">
+        <div class="mirror-card">
+          <span class="mirror-status">22 entregas</span>
+          <h3>Celular e visual</h3>
+          <p>No celular, as listas viraram cartões, os botões ficaram fáceis de tocar e o “voltar” fecha a janela aberta. No computador, o visual foi padronizado, do notebook ao monitor grande.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">20 entregas</span>
+          <h3>Agenda, tarefas e prazos</h3>
+          <p>Tarefa e prazo aparecem no dia do início e no do prazo fatal. Entraram o papel Revisor, a tarefa privada, a pauta de audiências e diligências com local e o acordo em até 120 parcelas, com lembrete 5 dias antes.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">18 entregas</span>
+          <h3>Portal do Cliente</h3>
+          <p>Melhorias feitas conforme os pedidos: acesso mais simples, processos, pagamentos e documentos mais claros e relatório em PDF ou Excel para baixar. Anotações internas e processos sigilosos não aparecem.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">16 entregas</span>
+          <h3>Segurança e desempenho</h3>
+          <p>Mais controle nos processos sigilosos, troca de senha mais segura e mais proteção para boletos e contratos. O código que o sistema carrega ao abrir ficou 16 vezes menor.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">12 entregas</span>
+          <h3>Processos, contatos e relatórios</h3>
+          <p>Carteira de Processos em PDF e Excel, com versão para o cliente. Contatos repetidos podem ser reunidos em um só cadastro, com prévia antes de confirmar.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">4 entregas</span>
+          <h3>Financeiro</h3>
+          <p>Parcelamento em até 120 vezes, pelo valor total ou pelo valor da parcela, com a opção de cancelar de uma vez as parcelas em aberto.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contract-mirror" id="retrospectiva" aria-labelledby="retro-title">
+      <div class="section-header" style="margin-block-end: 0.5rem;">
+        <span class="section-eyebrow">Desde o início do contrato</span>
+        <h2 id="retro-title">Retrospectiva: o que cada mês trouxe</h2>
+        <p>Um resumo do caminho, de setembro até aqui.</p>
+      </div>
+      <div class="mirror-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));">
+        <div class="mirror-card">
+          <span class="mirror-status">Setembro</span>
+          <h3>Acesso e organização</h3>
+          <p>Login protegido por pessoa, convite do Portal por link, relatório de agenda por cliente e filtros rápidos por período.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">Outubro</span>
+          <h3>Prazos e carteira tributária</h3>
+          <p>Acompanhamentos só em dias úteis, histórico de cada tarefa, campo Providência e 109 processos tributários importados por planilha.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">Novembro</span>
+          <h3>Relatórios, processos e financeiro</h3>
+          <p>Relatórios em 3 cliques, cadastro de processo em 3 passos, Agenda do Escritório, pedido de nova data, financeiro no Portal, estorno de pagamentos e ajuda “?” nas telas.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">Dezembro</span>
+          <h3>Pedidos do escritório, celular e Portal</h3>
+          <p>Agenda nas duas datas, tarefa privada, acordo e parcelamento em até 120 vezes, contatos em um só cadastro, uso no celular e as melhorias do Portal.</p>
+        </div>
+      </div>
+      <p style="margin: 1.25rem 0 0;"><strong>Trabalho realizado com a Judit:</strong> em novembro, desenvolvemos e testamos a integração com os tribunais. Ela deixou <strong>15.021 andamentos de 146 processos</strong> guardados no sistema. O projeto foi concluído e o serviço não segue em 2027. As publicações da AASP continuam como sempre.</p>
+    </section>
+
+    <section class="contract-mirror" id="um-contrato" aria-labelledby="valor-title">
+      <div class="section-header" style="margin-block-end: 0.5rem;">
+        <span class="section-eyebrow">O valor da parceria</span>
+        <h2 id="valor-title">Seis serviços em um só contrato</h2>
+        <p>Uma equipe só, que já conhece o escritório e responde por tudo.</p>
+      </div>
+      <div class="mirror-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));">
+        <div class="mirror-card">
+          <span class="mirror-status">Desenvolvimento</span>
+          <h3>Sistema sob medida</h3>
+          <p>Agenda, processos, contratos, financeiro e relatórios feitos para a rotina da A.Reis.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">Integrações</span>
+          <h3>Tudo no mesmo lugar</h3>
+          <p>Publicações da AASP, e-mail do escritório e importação de planilhas dentro do sistema.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">Relacionamento</span>
+          <h3>Portal do Cliente</h3>
+          <p>Um canal com a marca do escritório para processos, documentos e pagamentos.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">Design</span>
+          <h3>Computador e celular</h3>
+          <p>Telas pensadas para cada tamanho. No celular, o sistema pode ficar na tela inicial, sem baixar em loja.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">Segurança</span>
+          <h3>Cuidado com os dados</h3>
+          <p>Controle de quem vê o quê, proteção de processos sigilosos e cópia do banco de dados antes das atualizações.</p>
+        </div>
+        <div class="mirror-card">
+          <span class="mirror-status">Suporte</span>
+          <h3>Gente que atende</h3>
+          <p>Orientação à equipe e pedidos do dia a dia que entram no sistema como melhoria.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="contract-mirror" id="espelho-contrato" aria-labelledby="mirror-title">
       <div class="section-header" style="margin-block-end: 0.5rem;">
-        <span class="section-eyebrow">Cumprimento Integral do Objeto Contratual</span>
-        <h2 id="mirror-title">Leitura em 30 Segundos: O Que o Contrato Previa × O Que Foi Entregue</h2>
-        <p>Cruzamento direto das 3 obrigações da Cláusula 1ª do contrato assinado em setembro com as entregas em produção.</p>
+        <span class="section-eyebrow">Compromisso com o contrato</span>
+        <h2 id="mirror-title">O que o contrato pede e o que o escritório recebeu</h2>
+        <p>Os três itens da Cláusula 1ª, lado a lado com o que foi feito.</p>
       </div>
-
-      <div class="mirror-grid">
+      <div class="mirror-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));">
         <div class="mirror-card">
-          <span class="mirror-status">✅ Cláusula 1ª (Item 1) • 100% Cumprido e Superado</span>
-          <h3>1. Desenvolvimento Evolutivo &amp; Novas APIs</h3>
-          <p>
-            <strong>O que o contrato previa:</strong> Criação de novos recursos sob demanda e conexão de novas APIs conforme a necessidade do escritório.<br /><br />
-            <strong>O que entregamos:</strong> Conexão empresarial completa com a <strong>API da Judit</strong> (Tribunais + Diário da Justiça DJEN por OAB + Download de Autos + Enriquecimento CPF/CNPJ), <strong>Nova Aba Financeiro do Portal do Cliente</strong>, <strong>Central de Relatórios em 3 cliques</strong>, <strong>Dossiê Executivo em PDF</strong>, <strong>Módulo Inteligência &amp; Jurimetria</strong>, <strong>Due Diligence por CPF/CNPJ</strong>, <strong>Novo Processo em 3 Passos</strong> e <strong>Workflow Extrajudicial</strong>.
-          </p>
+          <span class="mirror-status">✅ Cumprido</span>
+          <h3>Novos recursos e integrações</h3>
+          <p>Relatórios em 3 cliques, dossiê do processo em PDF, cadastro de processo em 3 passos, financeiro no Portal, tarefa privada, acordo em parcelas e o projeto da Judit.</p>
         </div>
-
         <div class="mirror-card">
-          <span class="mirror-status">✅ Cláusula 1ª (Item 2) • 100% Cumprido</span>
-          <h3>2. Manutenção Preventiva, Corretiva &amp; Backups</h3>
-          <p>
-            <strong>O que o contrato previa:</strong> Estabilidade contínua da plataforma, evolução preventiva e rotina de backups a cada atualização.<br /><br />
-            <strong>O que entregamos:</strong> Arquitetura de <strong>Alta Disponibilidade</strong> para uso simultâneo de toda a equipe, proteção de login individualizada por conta (sem bloquear o Wi-Fi do escritório), <strong>blindagem ativa nas 594 rotas da API</strong>, <strong>16.090 testes automatizados</strong> e <strong>backup integral do banco de dados em 100% das 239 atualizações</strong>.
-          </p>
+          <span class="mirror-status">✅ Cumprido</span>
+          <h3>Manutenção e cópias de segurança</h3>
+          <p>Atualizações constantes, 18.444 testes automáticos e cópia do banco de dados antes das atualizações.</p>
         </div>
-
         <div class="mirror-card">
-          <span class="mirror-status">✅ Cláusula 1ª (Item 3) • 100% Cumprido</span>
-          <h3>3. Suporte Especializado &amp; Implantação Operacional</h3>
-          <p>
-            <strong>O que o contrato previa:</strong> Apoio técnico especializado à equipe para adequação do sistema à rotina do escritório.<br /><br />
-            <strong>O que entregamos:</strong> Importação de <strong>109 processos tributários</strong>, padronização e conferência dos <strong>631 processos da carteira</strong>, <strong>unificação de cadastros duplicados</strong>, ativação dos <strong>perfis das 7 assistentes</strong>, redistribuição das tarefas históricas, configuração completa do <strong>e-mail institucional + DMARC na KingHost</strong> e instalação de <strong>balões de Ajuda Contextual ("?")</strong> em todo o sistema.
-          </p>
+          <span class="mirror-status">✅ Cumprido</span>
+          <h3>Suporte à equipe</h3>
+          <p>Importação dos processos tributários, padronização da carteira, acessos das assistentes, e-mail do escritório e guias de uso.</p>
         </div>
       </div>
     </section>
 
-    <!-- VISÃO EXECUTIVA DA JORNADA MÊS A MÊS -->
-    <section class="story-box" id="visao-geral" aria-labelledby="story-title">
-      <div class="story-header">
-        <span class="story-badge">📈 A EVOLUÇÃO MÊS A MÊS</span>
-        <h2 id="story-title">A linha de evolução do sistema em 3 atos</h2>
-      </div>
-      <p style="margin: 0; color: var(--text-muted); font-size: 1.02rem;">
-        Partindo da <strong>Base Fundacional</strong> implantada até agosto, estruturamos a evolução dos últimos 85 dias em uma sequência lógica para que o escritório crescesse com segurança:
-      </p>
-      <div class="story-grid">
-        <div class="story-step">
-          <span class="month-tag">ATO 1 • SETEMBRO/2026</span>
-          <h3>Alta Disponibilidade &amp; Capacidade</h3>
-          <p>Preparamos o servidor para múltiplos acessos simultâneos o dia inteiro, isolamos a proteção de senha por conta individual e refinamos a visualização rápida da Agenda e do Portal.</p>
-        </div>
-        <div class="story-step">
-          <span class="month-tag">ATO 2 • OUTUBRO/2026</span>
-          <h3>Governança da Agenda &amp; Carteira Tributária</h3>
-          <p>Implantamos prazos em dias úteis, perfil de gestão para a Adriana, importação dos 109 processos tributários da Receita Federal, aba Histórico de Auditoria nas tarefas, cadeado no título e campo Providência.</p>
-        </div>
-        <div class="story-step">
-          <span class="month-tag">ATO 3 • NOVEMBRO/2026 (1ª QUINZENA)</span>
-          <h3>Conexão com Tribunais (Judit) &amp; Automação</h3>
-          <p>Lançamos a baixa em lote de prazos repetidos, convite via WhatsApp, desligamento seguro, workflow extrajudicial e a conexão direta com os tribunais e Diário da Justiça via Judit (piloto em 140 processos).</p>
-        </div>
-        <div class="story-step">
-          <span class="month-tag">ATO 4 • NOVEMBRO/2026 (2ª QUINZENA)</span>
-          <h3>Inteligência, Relatórios, Equipe &amp; Portal Financeiro</h3>
-          <p>Entregamos a Central de Relatórios em 3 cliques, Dossiê PDF para cliente, Raio-X e Jurimetria, Consulta CPF/CNPJ (Due Diligence), Novo Processo em 3 Passos, Ajuda "?" em tudo e a Nova Aba Financeiro do Portal.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- EVOLUÇÃO POR ÁREA (CARDS ESCANEÁVEIS COM FILTRO POR CATEGORIA) -->
-    <section id="evolucao-areas" aria-labelledby="ba-heading">
+    <section id="em-andamento" aria-labelledby="wip-heading">
       <div class="section-header">
-        <span class="section-eyebrow">Escopo Completo em Leitura Rápida</span>
-        <h2 id="ba-heading">As 8 Áreas Estratégicas: O Que Foi Entregue na Prática</h2>
-        <p>Clique nos botões abaixo para filtrar por tema ou digite qualquer palavra na busca para localizar uma entrega instantaneamente.</p>
+        <span class="section-eyebrow">Próximos passos</span>
+        <h2 id="wip-heading">O que segue em 2027</h2>
+        <p>O escritório volta do recesso em 4 de janeiro, e o trabalho continua por aqui.</p>
       </div>
 
-      <div class="filter-bar">
-        <div class="filter-top">
-          <input
-            type="search"
-            id="card-search"
-            class="search-input"
-            placeholder="🔍 Pesquisar entrega (ex.: Judit, Portal, Mensalidades, Agenda, Tributário, Relatórios, Equipe, KingHost...)"
-            aria-label="Pesquisar entregas no relatório"
-          />
-          <span id="search-count" style="font-size: 0.9rem; font-weight: 700; color: var(--text-muted);">
-            Exibindo todas as 8 áreas estratégicas
-          </span>
-        </div>
-        <div class="category-pills" role="group" aria-label="Filtrar áreas por categoria">
-          <button type="button" class="cat-btn active" data-filter="all">Todas as 8 Áreas</button>
-          <button type="button" class="cat-btn" data-filter="tribunais">🏛️ Tribunais, Judit &amp; Inteligência</button>
-          <button type="button" class="cat-btn" data-filter="agenda">📅 Agenda, Prazos &amp; Processos</button>
-          <button type="button" class="cat-btn" data-filter="portal">💎 Portal do Cliente &amp; Relatórios</button>
-          <button type="button" class="cat-btn" data-filter="equipe">👩‍💼 Equipe, Infra &amp; Segurança</button>
-        </div>
-      </div>
-
-      <div class="ba-grid" id="ba-grid">
-        <!-- Card 1 -->
-        <article class="ba-card" data-category="equipe" data-searchable="infraestrutura performance login disponibilidade servidor seguranca wifi rede kinghost dmarc email smtp">
-          <div class="ba-card-header">
-            <h3 class="ba-title">1. Alta Disponibilidade, Acesso &amp; E-mail</h3>
-            <span class="pr-pill">✅ 100% Concluído</span>
-          </div>
-          <div class="executive-summary-pill">
-            <strong>💡 Ganho Prático para o Escritório</strong>
-            Servidor preparado para toda a equipe trabalhando ao mesmo tempo, login individualizado sem travar o Wi-Fi e disparos de e-mail autenticados.
-          </div>
-          <div class="ba-evolution-strip">
-            <strong>Evolução:</strong> Da configuração inicial de partida para arquitetura de alta capacidade e segurança ativa.
-          </div>
-          <div class="ba-after">
-            <strong>🚀 Recursos Entregues e Ativos</strong>
-            <ul class="check-list">
-              <li><strong>Reciclagem inteligente de conexões</strong> (WebSocket, memória e documentos) para estabilidade o dia inteiro.</li>
-              <li><strong>Proteção de login por conta individual:</strong> se alguém errar a senha, apenas a conta dela aguarda, sem bloquear o Wi-Fi do escritório.</li>
-              <li><strong>Credencial de e-mail institucional e autenticação DMARC configuradas na KingHost</strong> para disparos automáticos.</li>
-              <li><strong>Validação ativa nas 594 rotas</strong> e backup completo do banco antes de 100% das atualizações.</li>
-            </ul>
-          </div>
+      <div class="status-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));">
+        <article class="status-card in-progress">
+          <span class="status-tag tag-blue">💎 Em testes finais</span>
+          <h3>Portal do Cliente</h3>
+          <p>As melhorias pedidas já estão no ar. Agora falta concluir os testes para receber o primeiro cliente.</p>
         </article>
-
-        <!-- Card 2 -->
-        <article class="ba-card" data-category="agenda" data-searchable="agenda prazos governanca dias uteis feriados baixa lote historico auditoria providencia extrajudicial kanban ex-colaboradoras">
-          <div class="ba-card-header">
-            <h3 class="ba-title">2. Agenda Executiva &amp; Governança de Prazos</h3>
-            <span class="pr-pill">✅ 35+ Entregas no Ar</span>
-          </div>
-          <div class="executive-summary-pill">
-            <strong>💡 Ganho Prático para o Escritório</strong>
-            Prazos só em dias úteis, baixa de 20 acompanhamentos em 1 clique, rastreabilidade de quem alterou datas e visão de carga por colaboradora.
-          </div>
-          <div class="ba-evolution-strip">
-            <strong>Evolução:</strong> De uma agenda básica em dias corridos para um centro de controle completo da Controladoria.
-          </div>
-          <div class="ba-after">
-            <strong>🚀 Recursos Entregues e Ativos</strong>
-            <ul class="check-list">
-              <li><strong>Motor de dias úteis e feriados:</strong> acompanhamentos pulam sábados, domingos e feriados nacionais.</li>
-              <li><strong>Baixa inteligente em lote:</strong> conclui ou cancela todas as repetições futuras de um prazo com 1 clique.</li>
-              <li><strong>Aba Histórico de Auditoria:</strong> linha do tempo imutável que registra quem alterou data, status ou responsável.</li>
-              <li><strong>Cadeado no título da tarefa</strong> (exclusivo da gestão) e destaque visual para o campo <strong>Providência</strong>.</li>
-              <li><strong>Fluxo "Pedir Nova Data"</strong> com aprovação/recusa justificada e trava de Prazo Fatal.</li>
-              <li><strong>Workflow Automático Extrajudicial em 6 etapas</strong> e <strong>Agenda do Escritório</strong> com carga por pessoa (tarefas históricas já redistribuídas!).</li>
-            </ul>
-          </div>
+        <article class="status-card in-progress">
+          <span class="status-tag tag-blue">📱 Próximas atualizações</span>
+          <h3>Mais melhorias no celular</h3>
+          <p>Uma nova rodada para a lista e a ficha de processos, a Agenda, a ficha do contato e a tela inicial.</p>
         </article>
-
-        <!-- Card 3 -->
-        <article class="ba-card" data-category="tribunais" data-searchable="judit tribunais tjsp trt trf andamentos automatico oab djen diario justica aasp ged autos pdf cpf cnpj">
-          <div class="ba-card-header">
-            <h3 class="ba-title">3. Conexão Direta com Tribunais (Judit)</h3>
-            <span class="pr-pill">✅ 55+ Entregas no Ar</span>
-          </div>
-          <div class="executive-summary-pill">
-            <strong>💡 Ganho Prático para o Escritório</strong>
-            Sincronização de capa, andamentos, PDFs do juiz e intimações do Diário da Justiça direto dos tribunais, sem mexer em nada na AASP.
-          </div>
-          <div class="ba-evolution-strip">
-            <strong>Evolução:</strong> Substituição da base pública limitada do governo (DataJud) pela conexão empresarial Judit.
-          </div>
-          <div class="ba-after">
-            <strong>🚀 Recursos Entregues e Ativos</strong>
-            <ul class="check-list">
-              <li><strong>Botão "Atualizar via Judit" em 1 clique:</strong> puxa capa oficial e histórico de movimentações (com trava de 24h contra cobrança dupla).</li>
-              <li><strong>Robô de Monitoramento Diário de Processos:</strong> vigia novas movimentações nos tribunais automaticamente.</li>
-              <li><strong>Monitoramento do Diário da Justiça (DJEN) por OAB:</strong> captura diária em módulo 100% independente da <strong>AASP</strong> (que segue intocada).</li>
-              <li><strong>Download direto de Autos/PDFs do Tribunal para o GED</strong> com leitor de PDF integrado.</li>
-              <li><strong>Botão "Completar com Judit"</strong> (preenche ficha do cliente pelo CPF/CNPJ) e painel de custos em R$.</li>
-            </ul>
-          </div>
+        <article class="status-card in-progress">
+          <span class="status-tag tag-blue">🛡️ Segurança</span>
+          <h3>Mais uma camada de proteção</h3>
+          <p>Além da cópia feita antes das atualizações, uma cópia diária em nuvem externa, com dados e documentos.</p>
         </article>
-
-        <!-- Card 4 -->
-        <article class="ba-card" data-category="portal" data-searchable="relatorios central assistente que relatorio voce quer dossie executivo pdf excel cliente">
-          <div class="ba-card-header">
-            <h3 class="ba-title">4. Central de Relatórios em 3 Cliques &amp; Dossiê PDF</h3>
-            <span class="pr-pill">✅ 100% Concluído</span>
-          </div>
-          <div class="executive-summary-pill">
-            <strong>💡 Ganho Prático para o Escritório</strong>
-            Qualquer pessoa autorizada gera relatórios escolhendo um dos 8 cartões prontos, inclusive um Dossiê em PDF em linguagem simples para o cliente.
-          </div>
-          <div class="ba-evolution-strip">
-            <strong>Evolução:</strong> De um formulário técnico de múltiplos filtros para autoatendimento visual em 3 cliques.
-          </div>
-          <div class="ba-after">
-            <strong>🚀 Recursos Entregues e Ativos</strong>
-            <ul class="check-list">
-              <li><strong>Assistente "Que relatório você quer?"</strong> com <strong>8 cartões prontos</strong> para a rotina do escritório.</li>
-              <li><strong>Prévia imediata na tela</strong> e exportação com 1 clique em <strong>PDF</strong> ou <strong>Excel</strong>.</li>
-              <li><strong>Dossiê Executivo do Processo em PDF</strong> com duas versões: <em>Versão Cliente</em> (linguagem acessível e zero dados internos) e <em>Versão Interna</em>.</li>
-              <li><strong>Histórico "Relatórios gerados"</strong> em português claro com botão <em>"Gerar de novo"</em>.</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Card 5 -->
-        <article class="ba-card" data-category="tribunais" data-searchable="inteligencia jurimetria raio-x jurisprudencia aasp due diligence consulta cpf cnpj trabalhista rh 140 processos">
-          <div class="ba-card-header">
-            <h3 class="ba-title">5. Inteligência Jurídica, Raio-X &amp; Due Diligence</h3>
-            <span class="pr-pill">✅ 140 Processos no Piloto</span>
-          </div>
-          <div class="executive-summary-pill">
-            <strong>💡 Ganho Prático para o Escritório</strong>
-            Resumo visual no topo de cada processo, buscador instantâneo no acervo do escritório e consulta nacional de CPF/CNPJ para análise de risco e RH.
-          </div>
-          <div class="ba-evolution-strip">
-            <strong>Evolução:</strong> Criação do núcleo analítico alimentado por dados reais sincronizados dos tribunais.
-          </div>
-          <div class="ba-after">
-            <strong>🚀 Recursos Entregues e Ativos</strong>
-            <ul class="check-list">
-              <li><strong>Piloto executado em 140 processos reais</strong> (TJSP, TRT-2 e TRF-3), preenchendo automaticamente 14.800 movimentações do histórico.</li>
-              <li><strong>Cartão "Raio-X do Processo"</strong> no topo da ficha com fase atual, linha do tempo por instância e comparativo com a vara.</li>
-              <li><strong>Jurimetria Visual</strong> por tribunal e buscador tipo "Google interno" de <strong>Jurisprudência + AASP</strong>.</li>
-              <li><strong>Nova tela "Consulta por CPF/CNPJ" (Due Diligence e RH):</strong> inclui busca por partes inferidas que localiza inclusive processos trabalhistas onde o TRT oculta o CPF, gerando PDF por área sem misturar com a base de clientes.</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Card 6 -->
-        <article class="ba-card" data-category="agenda" data-searchable="processos cadastro 3 passos tributario receita federal administrativo civel carteira padronizacao 631 unificacao duplicados">
-          <div class="ba-card-header">
-            <h3 class="ba-title">6. Novo Processo em 3 Passos &amp; Carteira Tributária</h3>
-            <span class="pr-pill">✅ 631 Processos Conferidos</span>
-          </div>
-          <div class="executive-summary-pill">
-            <strong>💡 Ganho Prático para o Escritório</strong>
-            Cadastro guiado para processos Judiciais e Administrativos (Receita/CARF/SEFAZ), 100% da carteira padronizada e cadastros duplicados unificados.
-          </div>
-          <div class="ba-evolution-strip">
-            <strong>Evolução:</strong> Expansão do padrão judicial CNJ para cobrir toda a área Tributária e Administrativa.
-          </div>
-          <div class="ba-after">
-            <strong>🚀 Recursos Entregues e Ativos</strong>
-            <ul class="check-list">
-              <li><strong>Novo Processo em 3 etapas:</strong> Natureza Judicial (com validação de dígito CNJ) × Administrativa, <strong>12 Áreas do Direito</strong> e múltiplos co-responsáveis.</li>
-              <li><strong>Importação de 109 processos administrativos tributários</strong> da Receita Federal (39 empresas).</li>
-              <li><strong>Padronização e conferência de todos os 631 processos da carteira</strong> (incluindo a unificação de 279 processos Cíveis).</li>
-              <li><strong>Ficha dividida entre "Dados do Escritório" × "Dados do Tribunal"</strong>.</li>
-              <li><strong>Trava anti-duplicidade de CPF/CNPJ e processo</strong> + <strong>unificação de cadastros históricos duplicados concluída</strong>.</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Card 7 -->
-        <article class="ba-card" data-category="equipe" data-searchable="equipe gestao perfis adriana assistentes whatsapp convite desligamento celular tablet ajuda contextual">
-          <div class="ba-card-header">
-            <h3 class="ba-title">7. Gestão de Equipe, WhatsApp &amp; Ajuda "?"</h3>
-            <span class="pr-pill">✅ 7 Assistentes Ativas</span>
-          </div>
-          <div class="executive-summary-pill">
-            <strong>💡 Ganho Prático para o Escritório</strong>
-            Perfis das 7 assistentes já ativados em 1 clique, convite copiável para o WhatsApp, desligamento seguro de equipe e explicação "?" em cada botão.
-          </div>
-          <div class="ba-evolution-strip">
-            <strong>Evolução:</strong> De permissões técnicas individuais para gestão visual rápida no computador e no celular.
-          </div>
-          <div class="ba-after">
-            <strong>🚀 Recursos Entregues e Ativos</strong>
-            <ul class="check-list">
-              <li><strong>Nova central Admin › Equipe</strong> com gaveta lateral, <strong>5 Perfis Prontos em 1 clique</strong> e <strong>acessos das 7 assistentes já configurados e ativos</strong>.</li>
-              <li><strong>Botão "Link de acesso"</strong> para copiar o convite e enviar direto no WhatsApp da nova colaboradora.</li>
-              <li><strong>Fluxo de desligamento seguro:</strong> transfere todas as tarefas abertas em lote antes de desativar um acesso.</li>
-              <li><strong>Balões de Ajuda Contextual ("?")</strong> ao lado dos botões de Financeiro, Admin, Equipe, Portal, Processos, Publicações e Agenda.</li>
-              <li><strong>Layout 100% responsivo</strong> homologado para uso em celular, tablet e computador.</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Card 8 -->
-        <article class="ba-card" data-category="portal" data-searchable="portal cliente financeiro mensalidades cliente desde processos em andamento situacao angelica diretoria">
-          <div class="ba-card-header">
-            <h3 class="ba-title">8. Portal do Cliente &amp; Nova Aba Financeiro</h3>
-            <span class="pr-pill">✅ No Ar • Visão Diretoria</span>
-          </div>
-          <div class="executive-summary-pill">
-            <strong>💡 Ganho Prático para o Escritório</strong>
-            Vitrine executiva de alto padrão para o cliente acompanhar seu histórico de mensalidades e a situação de seus processos, exatamente como idealizado pela Dra. Angélica.
-          </div>
-          <div class="ba-evolution-strip">
-            <strong>Evolução:</strong> De consulta básica de faturas para um painel executivo de transparência e relacionamento.
-          </div>
-          <div class="ba-after">
-            <strong>🚀 Recursos Entregues e Ativos</strong>
-            <ul class="check-list">
-              <li><strong>Cartão "Cliente desde":</strong> destaca o mês e ano de início da parceria com o escritório.</li>
-              <li><strong>Cartão "Mensalidades do Ano":</strong> exibe o resumo anual (ex.: <em>"11 de 12 pagas"</em>) alimentado pela categoria <em>Mensalidade</em>.</li>
-              <li><strong>Tabela "Processos em Andamento":</strong> mostra Partes, Número, Tipo, Valor da Causa configurável e a coluna <strong>"Situação para o Cliente"</strong>.</li>
-              <li><strong>Privacidade e precisão contábil:</strong> proteção total de anotações internas, faturas quitadas exibidas como <em>"Pago"</em> e DRE protegido contra duplicidades.</li>
-            </ul>
-          </div>
+        <article class="status-card in-progress">
+          <span class="status-tag tag-blue">🔄 Sempre</span>
+          <h3>Atualizações contínuas</h3>
+          <p>Melhorias gerais, acompanhamento da velocidade e novos pedidos da equipe.</p>
         </article>
       </div>
     </section>
 
-    <!-- ACORDEÃO DETALHADO POR MÓDULO (Modern Web Guidance compliant) -->
+    <section class="story-box" id="proximos-passos" aria-labelledby="fim-title">
+      <div class="story-header">
+        <h2 id="fim-title">Obrigado pela confiança, Dra. Angélica.</h2>
+      </div>
+      <p style="margin: 0; font-size: 1.1rem;">Em 4 de janeiro, seguimos juntos: concluir os testes do Portal, apresentar as novidades de dezembro à equipe e ouvir os próximos pedidos.</p>
+    </section>
+
     <section class="accordion-section" id="entregas-detalhadas" aria-labelledby="acc-heading">
       <div class="accordion-toolbar">
         <div class="section-header" style="margin-block-end: 0;">
-          <span class="section-eyebrow">Auditoria Técnica por Módulo</span>
-          <h2 id="acc-heading">Catálogo Detalhado de Funcionalidades e Pacotes (PRs #4 a #253)</h2>
-          <p>Clique em qualquer módulo abaixo caso deseje consultar a lista técnica detalhada e os números dos pacotes publicados.</p>
+          <span class="section-eyebrow">Para consulta</span>
+          <h2 id="acc-heading">Histórico completo</h2>
+          <p>O detalhe de cada entrega, por tema, por área e por período.</p>
         </div>
         <button
           type="button"
@@ -1388,14 +1244,31 @@
       </div>
 
       <div class="accordion" id="modulos-accordion" aria-labelledby="acc-heading">
-        <details open>
-          <summary>Módulo 1 — Infraestrutura, Alta Disponibilidade, E-mail Institucional &amp; Segurança (PRs #4 a #16, #19, #54 a #59, #248)</summary>
+        <details>
+          <summary>Dezembro/2026 — Pedidos do Escritório, Celular, Portal &amp; Solidez (PRs #326 a #407)</summary>
+          <div class="details-body">
+            <ul class="feature-list">
+              <li><strong>Agenda em duas datas, papel Revisor e atalhos do menu (PRs #326 a #329):</strong> Tarefa e prazo no dia do início e do prazo fatal, marcação de quem revisa e janelas de <em>Novo Prazo</em> e <em>Novo Negócio</em> abrindo direto.</li>
+              <li><strong>Portal do Cliente mais completo (PRs #330 a #347):</strong> Convite e acesso simplificados, privacidade de anotações e processos sigilosos, relatório de processos em PDF/Excel, financeiro com pagamentos e registro do que o cliente acessa e baixa.</li>
+              <li><strong>Painel da Agenda e segurança de senha (PRs #348 a #355):</strong> Contagens calculadas direto no banco de dados, prazo de publicação no horário de Brasília e troca de senha que encerra os outros acessos.</li>
+              <li><strong>Experiência de aplicativo no celular e novo acabamento no computador (PRs #356 a #370, #393, #396 e #398):</strong> Tabelas em cartões, telas que se encaixam do celular ao monitor grande e visual padronizado em todo o sistema.</li>
+              <li><strong>Tarefa privada (PRs #371, #375, #377 a #379):</strong> Assunto reservado some das listas, relatórios e painéis de quem não pode ver. A permissão é concedida pela administração.</li>
+              <li><strong>Parcelamento e acordo em até 120 parcelas (PRs #372, #373, #380, #384 a #387):</strong> No Financeiro, com o centavo certo na última parcela. Na Agenda, uma tarefa por vencimento e lembrete 5 dias antes nos acordos novos.</li>
+              <li><strong>Contatos duplicados (PRs #374, #376, #381 e #383):</strong> Tela de duplicados com prévia, junção em um só cadastro e aviso preventivo na edição, na Lixeira, no Comercial e na importação.</li>
+              <li><strong>Sigilo, segurança e avisos claros (PRs #389 a #392, #394, #395 e #397):</strong> Mais controle no acesso a processos sigilosos e mensagens mais claras na tela.</li>
+              <li><strong>Desempenho e solidez (PRs #399 a #407):</strong> Código de abertura 16 vezes menor, mais proteção para boletos, contratos e avisos, e guia de recuperação testado em ambiente isolado.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details>
+          <summary>Módulo 1 — Infraestrutura, Desempenho, E-mail Institucional &amp; Segurança (PRs #4 a #16, #19, #54 a #59, #248)</summary>
           <div class="details-body">
             <ul class="feature-list">
               <li><strong>Gerenciamento dinâmico de conexões em tempo real (PRs #4, #15, #16):</strong> Otimização do ciclo de vida das conexões de notificações (WebSocket), memória rápida (Redis) e repositório de documentos (MinIO), garantindo estabilidade contínua para toda a equipe.</li>
               <li><strong>Proteção inteligente de login por conta individual (PRs #5, #8, #13):</strong> Isolamento das tentativas de login por usuário para que bloqueios preventivos de senha nunca afetem o endereço IP da rede Wi-Fi do escritório.</li>
               <li><strong>E-mail institucional e autenticação DMARC na KingHost (Concluído):</strong> Credencial da conta <code>tecnologia@areisadvogados.com.br</code> atualizada e autenticidade DMARC configurada para disparo automático de convites e alertas.</li>
-              <li><strong>Validação ativa de permissões em 100% das 594 rotas (PRs #19, #54, #56, #59):</strong> Migração das 178 rotas restantes para verificação instantânea de conta ativa no banco de dados a cada clique, além de rotina de backup PostgreSQL antes de 100% dos deploys.</li>
+              <li><strong>Validação ativa de permissões nas rotas do sistema (PRs #19, #54, #56, #59):</strong> Migração das 178 rotas restantes para verificação instantânea de conta ativa no banco de dados a cada clique, além de cópia do banco de dados antes das atualizações.</li>
             </ul>
           </div>
         </details>
@@ -1416,12 +1289,12 @@
         </details>
 
         <details>
-          <summary>Módulo 3 — Integração Judit: Sincronização Direta com Tribunais e Diário da Justiça (PRs #75 a #132 e #241)</summary>
+          <summary>Módulo 3 — Projeto Judit, trabalho realizado em novembro (PRs #75 a #132 e #241)</summary>
           <div class="details-body">
             <ul class="feature-list">
               <li><strong>Atualização de Processo em 1 Clique via Judit (PRs #79, #83, #88 a #92):</strong> Importação imediata da capa oficial do tribunal (vara, juiz, classe, assunto, valor da causa e partes) e de todo o histórico de movimentações, com trava inteligente de 24h para evitar consumo duplicado.</li>
-              <li><strong>Robô de Monitoramento Diário de Processos (PRs #94, #95, #98, #100, #101, #127, #241):</strong> Ativação individual ou em lote para acompanhamento contínuo de novos andamentos nos tribunais, com conciliação noturna automatizada.</li>
-              <li><strong>Monitoramento de Intimações no Diário da Justiça (DJEN) por OAB (PRs #99, #103, #105, #106):</strong> Captura automática de publicações oficiais por número de OAB em estrutura dedicada, operando em total harmonia e independência da integração AASP.</li>
+              <li><strong>Robô de Acompanhamento de Processos (PRs #94, #95, #98, #100, #101, #127, #241):</strong> Recurso desenvolvido para buscar novos andamentos, com ativação individual ou em lote.</li>
+              <li><strong>Diário da Justiça (DJEN) por OAB (PRs #99, #103, #105, #106):</strong> Recurso desenvolvido em estrutura separada, sem alterar a integração da AASP.</li>
               <li><strong>Importação de Autos e Anexos do Tribunal para o GED (PRs #110, #117, #120 a #124):</strong> Download direto das peças e documentos oficiais do tribunal para a aba GED do processo, com visualização integrada de PDF no navegador.</li>
               <li><strong>Enriquecimento Cadastral ("Completar com Judit") e Painel de Governança (PRs #93, #96, #97, #111 a #114, #125 a #132):</strong> Preenchimento automático de dados de clientes a partir do CPF/CNPJ e painel transparente em <em>Admin › Judit</em> com controle de consumo em reais.</li>
             </ul>
@@ -1436,7 +1309,7 @@
               <li><strong>Assistente "Que relatório você quer?" em 3 cliques (PRs #140, #142, #145, #148, #163 a #167, #174, #175, #179, #180, #186, #187):</strong> Interface intuitiva com 8 cartões prontos, prévia imediata na tela, exportação em PDF/Excel, histórico organizado em português e permissão específica para assistentes.</li>
               <li><strong>Dossiê Executivo do Processo em PDF (PRs #141 e #143):</strong> Relatório completo com a identidade visual da A.Reis Advogados em duas modalidades: <strong>"Para o cliente"</strong> (com explicação clara do andamento e proteção de dados internos) e <strong>"Interno"</strong>.</li>
               <li><strong>Cartão "Raio-X do Processo", Jurimetria Visual e Jurisprudência Interna + AASP (PRs #108 a #156, #173, #178):</strong> Painel visual no topo do processo, estatísticas por tribunal e motor de busca instantânea sobre decisões da carteira e publicações da AASP.</li>
-              <li><strong>Módulo "Consulta por CPF/CNPJ" para Due Diligence e Contratações (PRs #202, #203, #208, #209, #211, #212):</strong> Ferramenta dedicada no menu <em>Inteligência</em> com tecnologia de busca por partes inferidas e consulta direta aos tribunais (capaz de localizar inclusive ações trabalhistas onde o CPF é omitido na capa), gerando dossiê por área do Direito em PDF sem interferir na base de clientes.</li>
+              <li><strong>Módulo "Consulta por CPF/CNPJ" para Due Diligence e Contratações (PRs #202, #203, #208, #209, #211, #212):</strong> Recurso do projeto Judit no menu <em>Inteligência</em> com tecnologia de busca por partes inferidas e consulta direta aos tribunais (capaz de localizar inclusive ações trabalhistas onde o CPF é omitido na capa), gerando dossiê por área do Direito em PDF sem interferir na base de clientes.</li>
             </ul>
           </div>
         </details>
@@ -1476,17 +1349,222 @@
       </div>
     </section>
 
-    <!-- CRONOGRAMA DE DEPLOYS (Responsive Table compliant) -->
-    <section class="timeline-section" id="cronograma-deploys" aria-labelledby="timeline-heading">
-      <div class="section-header">
-        <span class="section-eyebrow">Histórico de Publicações</span>
-        <h2 id="timeline-heading">Cronograma Executivo de Evolução (Setembro a Novembro/2026)</h2>
-        <p>Visão consolidada dos 7 ciclos de entregas contínuas realizados pela Snipertec em produção.</p>
+    <section id="evolucao-areas" aria-labelledby="ba-heading">
+      <div class="accordion"><details>
+        <summary id="ba-heading">As 8 áreas do sistema, com busca</summary>
+        <div class="details-body">
+      <div class="filter-bar">
+        <div class="filter-top">
+          <input
+            type="search"
+            id="card-search"
+            class="search-input"
+            placeholder="🔍 Pesquisar entrega (ex.: Portal, Mensalidades, Agenda, Tributário, Relatórios, Equipe, KingHost...)"
+            aria-label="Pesquisar entregas no relatório"
+          />
+          <span id="search-count" style="font-size: 0.9rem; font-weight: 700; color: var(--text-muted);">
+            Exibindo todas as 8 áreas estratégicas
+          </span>
+        </div>
+        <div class="category-pills" role="group" aria-label="Filtrar áreas por categoria">
+          <button type="button" class="cat-btn active" data-filter="all">Todas as 8 Áreas</button>
+          <button type="button" class="cat-btn" data-filter="tribunais">🏛️ Inteligência &amp; Projeto Judit</button>
+          <button type="button" class="cat-btn" data-filter="agenda">📅 Agenda, Prazos &amp; Processos</button>
+          <button type="button" class="cat-btn" data-filter="portal">💎 Portal do Cliente &amp; Relatórios</button>
+          <button type="button" class="cat-btn" data-filter="equipe">👩‍💼 Equipe, Infra &amp; Segurança</button>
+        </div>
       </div>
 
+      <div class="ba-grid" id="ba-grid">
+        <!-- Card 1 -->
+        <article class="ba-card" data-category="equipe" data-searchable="infraestrutura performance login disponibilidade servidor seguranca wifi rede kinghost dmarc email smtp">
+          <div class="ba-card-header">
+            <h3 class="ba-title">1. Desempenho, Acesso &amp; E-mail</h3>
+            <span class="pr-pill">✅ Concluído</span>
+          </div>
+          <div class="executive-summary-pill">
+            <strong>💡 O que o escritório ganha</strong>
+            Servidor preparado para toda a equipe trabalhando ao mesmo tempo, login individualizado sem travar o Wi-Fi e disparos de e-mail autenticados.
+          </div>
+          <div class="ba-after">
+            <strong>🚀 O que foi entregue</strong>
+            <ul class="check-list">
+              <li><strong>Sistema preparado para toda a equipe</strong> trabalhar ao mesmo tempo, o dia inteiro.</li>
+              <li><strong>Proteção de login por conta individual:</strong> se alguém errar a senha, apenas a conta dela aguarda, sem bloquear o Wi-Fi do escritório.</li>
+              <li><strong>E-mail do escritório ativado e autenticado</strong> para convites e avisos automáticos.</li>
+              <li><strong>Conferência de acesso</strong> antes de abrir as informações e cópia do banco de dados antes das atualizações.</li>
+              <li><strong>Novo em dezembro:</strong> O código carregado na abertura ficou 16 vezes menor, com mais conforto no celular.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="ba-card" data-category="agenda" data-searchable="revisor privada acordo parcelas agenda prazos governanca dias uteis feriados baixa lote historico auditoria providencia extrajudicial kanban ex-colaboradoras">
+          <div class="ba-card-header">
+            <h3 class="ba-title">2. Agenda Executiva &amp; Governança de Prazos</h3>
+            <span class="pr-pill">✅ 35+ Entregas no Ar</span>
+          </div>
+          <div class="executive-summary-pill">
+            <strong>💡 O que o escritório ganha</strong>
+            Prazos só em dias úteis, baixa de 20 acompanhamentos em 1 clique, rastreabilidade de quem alterou datas e visão de carga por colaboradora.
+          </div>
+          <div class="ba-after">
+            <strong>🚀 O que foi entregue</strong>
+            <ul class="check-list">
+              <li><strong>Motor de dias úteis e feriados:</strong> acompanhamentos pulam sábados, domingos e feriados nacionais.</li>
+              <li><strong>Baixa inteligente em lote:</strong> conclui ou cancela todas as repetições futuras de um prazo com 1 clique.</li>
+              <li><strong>Aba Histórico de Auditoria:</strong> linha do tempo imutável que registra quem alterou data, status ou responsável.</li>
+              <li><strong>Cadeado no título da tarefa</strong> (exclusivo da gestão) e destaque visual para o campo <strong>Providência</strong>.</li>
+              <li><strong>Fluxo "Pedir Nova Data"</strong> com aprovação/recusa justificada e trava de Prazo Fatal.</li>
+              <li><strong>Workflow Automático Extrajudicial em 6 etapas</strong> e <strong>Agenda do Escritório</strong> com carga por pessoa (tarefas históricas já redistribuídas!).</li>
+              <li><strong>Novo em dezembro:</strong> Agenda no início e no prazo fatal, papel Revisor, tarefa privada e acordo em até 120 parcelas com lembrete.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="ba-card" data-category="tribunais" data-searchable="judit tribunais tjsp trt trf andamentos automatico oab djen diario justica aasp ged autos pdf cpf cnpj">
+          <div class="ba-card-header">
+            <h3 class="ba-title">3. Projeto Judit (trabalho realizado)</h3>
+            <span class="pr-pill">✅ Projeto concluído</span>
+          </div>
+          <div class="executive-summary-pill">
+            <strong>💡 O que o escritório ganha</strong>
+            15.021 andamentos de 146 processos ficaram guardados no sistema. O serviço não segue em 2027, e as publicações da AASP continuam como sempre.
+          </div>
+          <div class="ba-after">
+            <strong>🚀 O que foi entregue</strong>
+            <ul class="check-list">
+              <li><strong>Atualização do processo em 1 clique,</strong> com capa oficial e histórico de movimentações.</li>
+              <li><strong>Acompanhamento de processos e do Diário da Justiça por OAB,</strong> desenvolvidos em separado da AASP.</li>
+              <li><strong>Documentos do tribunal no GED,</strong> com leitor de PDF.</li>
+              <li><strong>Preenchimento de cadastro e consulta por CPF/CNPJ,</strong> com painel de custos.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="ba-card" data-category="portal" data-searchable="relatorios central assistente que relatorio voce quer dossie executivo pdf excel cliente">
+          <div class="ba-card-header">
+            <h3 class="ba-title">4. Central de Relatórios em 3 Cliques &amp; Dossiê PDF</h3>
+            <span class="pr-pill">✅ Concluído</span>
+          </div>
+          <div class="executive-summary-pill">
+            <strong>💡 O que o escritório ganha</strong>
+            Qualquer pessoa autorizada gera relatórios escolhendo um dos 8 cartões prontos, inclusive um Dossiê em PDF em linguagem simples para o cliente.
+          </div>
+          <div class="ba-after">
+            <strong>🚀 O que foi entregue</strong>
+            <ul class="check-list">
+              <li><strong>Assistente "Que relatório você quer?"</strong> com <strong>8 cartões prontos</strong> para a rotina do escritório.</li>
+              <li><strong>Prévia imediata na tela</strong> e exportação com 1 clique em <strong>PDF</strong> ou <strong>Excel</strong>.</li>
+              <li><strong>Dossiê Executivo do Processo em PDF</strong> com duas versões: <em>Versão Cliente</em> (linguagem acessível e zero dados internos) e <em>Versão Interna</em>.</li>
+              <li><strong>Histórico "Relatórios gerados"</strong> em português claro com botão <em>"Gerar de novo"</em>.</li>
+              <li><strong>Novo em dezembro:</strong> O próprio cliente pode baixar pelo Portal o relatório dos seus processos, em PDF ou Excel.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="ba-card" data-category="tribunais" data-searchable="inteligencia jurimetria raio-x jurisprudencia aasp due diligence consulta cpf cnpj trabalhista rh 140 processos">
+          <div class="ba-card-header">
+            <h3 class="ba-title">5. Inteligência Jurídica &amp; Raio-X</h3>
+            <span class="pr-pill">✅ 140 Processos no Piloto</span>
+          </div>
+          <div class="executive-summary-pill">
+            <strong>💡 O que o escritório ganha</strong>
+            Resumo visual no topo de cada processo, busca no acervo do escritório e gráficos por área do Direito.
+          </div>
+          <div class="ba-after">
+            <strong>🚀 O que foi entregue</strong>
+            <ul class="check-list">
+              <li><strong>Piloto executado em 140 processos reais</strong> (TJSP, TRT-2 e TRF-3), preenchendo automaticamente 14.800 movimentações do histórico.</li>
+              <li><strong>Cartão "Raio-X do Processo"</strong> no topo da ficha com fase atual, linha do tempo por instância e comparativo com a vara.</li>
+              <li><strong>Jurimetria Visual</strong> por tribunal e buscador tipo "Google interno" de <strong>Jurisprudência + AASP</strong>.</li>
+              <li><strong>Novo em dezembro:</strong> Gráficos por área do Direito nas Análises.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="ba-card" data-category="agenda" data-searchable="processos cadastro 3 passos tributario receita federal administrativo civel carteira padronizacao 631 unificacao duplicados">
+          <div class="ba-card-header">
+            <h3 class="ba-title">6. Novo Processo em 3 Passos &amp; Carteira Tributária</h3>
+            <span class="pr-pill">✅ 631 Processos Conferidos</span>
+          </div>
+          <div class="executive-summary-pill">
+            <strong>💡 O que o escritório ganha</strong>
+            Cadastro guiado para processos Judiciais e Administrativos (Receita/CARF/SEFAZ), carteira padronizada e ferramenta para manter cada contato em um só cadastro.
+          </div>
+          <div class="ba-after">
+            <strong>🚀 O que foi entregue</strong>
+            <ul class="check-list">
+              <li><strong>Novo Processo em 3 etapas:</strong> Natureza Judicial (com validação de dígito CNJ) × Administrativa, <strong>12 Áreas do Direito</strong> e múltiplos co-responsáveis.</li>
+              <li><strong>Importação de 109 processos administrativos tributários</strong> da Receita Federal (39 empresas).</li>
+              <li><strong>Padronização e conferência de todos os 631 processos da carteira</strong> (incluindo a unificação de 279 processos Cíveis).</li>
+              <li><strong>Ficha dividida entre "Dados do Escritório" × "Dados do Tribunal"</strong>.</li>
+              <li><strong>Trava anti-duplicidade de CPF/CNPJ e processo</strong> + <strong>primeira unificação de cadastros feita em novembro</strong>.</li>
+              <li><strong>Novo em dezembro:</strong> A carteira chegou a 701 processos, 70 a mais que no relatório de novembro.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article class="ba-card" data-category="equipe" data-searchable="equipe gestao perfis adriana assistentes whatsapp convite desligamento celular tablet ajuda contextual">
+          <div class="ba-card-header">
+            <h3 class="ba-title">7. Gestão de Equipe, WhatsApp &amp; Ajuda "?"</h3>
+            <span class="pr-pill">✅ 7 Assistentes Ativas</span>
+          </div>
+          <div class="executive-summary-pill">
+            <strong>💡 O que o escritório ganha</strong>
+            Perfis das 7 assistentes já ativados em 1 clique, convite copiável para o WhatsApp, desligamento seguro de equipe e explicação "?" em cada botão.
+          </div>
+          <div class="ba-after">
+            <strong>🚀 O que foi entregue</strong>
+            <ul class="check-list">
+              <li><strong>Nova central Admin › Equipe</strong> com gaveta lateral, <strong>5 Perfis Prontos em 1 clique</strong> e <strong>acessos das 7 assistentes já configurados e ativos</strong>.</li>
+              <li><strong>Botão "Link de acesso"</strong> para copiar o convite e enviar direto no WhatsApp da nova colaboradora.</li>
+              <li><strong>Fluxo de desligamento seguro:</strong> transfere todas as tarefas abertas em lote antes de desativar um acesso.</li>
+              <li><strong>Balões de Ajuda Contextual ("?")</strong> ao lado dos botões de Financeiro, Admin, Equipe, Portal, Processos, Publicações e Agenda.</li>
+              <li><strong>Layout adaptado</strong> para uso em celular, tablet e computador.</li>
+              <li><strong>Novo em dezembro:</strong> Uso no celular com cara de aplicativo e junção de contatos duplicados com prévia.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article class="ba-card" data-category="portal" data-searchable="portal cliente financeiro mensalidades cliente desde processos em andamento situacao angelica diretoria">
+          <div class="ba-card-header">
+            <h3 class="ba-title">8. Portal do Cliente &amp; Nova Aba Financeiro</h3>
+            <span class="pr-pill">✅ Em testes finais</span>
+          </div>
+          <div class="executive-summary-pill">
+            <strong>💡 O que o escritório ganha</strong>
+            Um canal do escritório para o cliente acompanhar mensalidades e a situação dos seus processos.
+          </div>
+          <div class="ba-after">
+            <strong>🚀 O que foi entregue</strong>
+            <ul class="check-list">
+              <li><strong>Cartão "Cliente desde":</strong> destaca o mês e ano de início da parceria com o escritório.</li>
+              <li><strong>Cartão "Mensalidades do Ano":</strong> exibe o resumo anual (ex.: <em>"11 de 12 pagas"</em>) alimentado pela categoria <em>Mensalidade</em>.</li>
+              <li><strong>Tabela "Processos em Andamento":</strong> mostra Partes, Número, Tipo, Valor da Causa configurável e a coluna <strong>"Situação para o Cliente"</strong>.</li>
+              <li><strong>Privacidade e precisão contábil:</strong> proteção total de anotações internas, faturas quitadas exibidas como <em>"Pago"</em> e DRE protegido contra duplicidades.</li>
+              <li><strong>Novo em dezembro:</strong> Mais informação para o cliente, relatório de processos para baixar e registro dos acessos.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+        </div>
+      </details></div>
+    </section>
+
+    <section class="timeline-section" id="cronograma-deploys" aria-labelledby="timeline-heading">
+      <div class="accordion"><details>
+        <summary id="timeline-heading">Os 11 ciclos de entrega, de setembro a dezembro</summary>
+        <div class="details-body">
       <div tabindex="0" role="region" aria-labelledby="timeline-caption" class="table-wrapper">
         <table class="responsive-timeline">
-          <caption id="timeline-caption">Ciclos de Desenvolvimento Evolutivo Publicados em Produção (01/09/2026 a 24/11/2026)</caption>
+          <caption id="timeline-caption">Ciclos de Desenvolvimento Evolutivo Publicados em Produção (01/09/2026 a 30/12/2026)</caption>
           <thead>
             <tr>
               <th scope="col">Ciclo / Período</th>
@@ -1499,7 +1577,7 @@
             <tr>
               <th scope="row">Ciclo 1<br><small>01/09 a 25/09/2026</small></th>
               <td>Marco Inicial e<br><strong>PRs #4 a #16</strong></td>
-              <td><strong>Alta Disponibilidade &amp; Acesso Inteligente</strong></td>
+              <td><strong>Desempenho &amp; Acesso Inteligente</strong></td>
               <td>Início formal do Contrato Evolutivo (01/09 e 04/09); otimização da infraestrutura para múltiplos acessos simultâneos (gerenciamento automático de conexões WebSocket, Redis e MinIO); proteção de login por conta individual; seletor de agendas no Kanban; filtros rápidos de período e convite por link seguro no Portal.</td>
             </tr>
             <tr>
@@ -1518,7 +1596,7 @@
               <th scope="row">Ciclo 4<br><small>09/11 a 15/11/2026</small></th>
               <td><strong>PRs #75 a #132</strong><br><small>(55+ entregas)</small></td>
               <td><strong>Integração Empresarial Judit (Tribunais &amp; DJEN)</strong></td>
-              <td>Conexão direta com os tribunais via <strong>Judit</strong>: botão <em>"Atualizar via Judit"</em> em 1 clique; <strong>Robô de Monitoramento Diário de Processos</strong>; captura automática de intimações no <strong>Diário da Justiça (DJEN) por OAB</strong> (preservando integralmente a AASP); download de autos do tribunal para o GED; enriquecimento cadastral por CPF/CNPJ e painel de governança de custos.</td>
+              <td>Conexão direta com os tribunais via <strong>Judit</strong>: botão <em>"Atualizar via Judit"</em> em 1 clique; <strong>robô de acompanhamento de processos</strong>; recurso para o <strong>Diário da Justiça (DJEN) por OAB</strong> (preservando integralmente a AASP); download de autos do tribunal para o GED; enriquecimento cadastral por CPF/CNPJ e painel de governança de custos.</td>
             </tr>
             <tr>
               <th scope="row">Ciclo 5<br><small>15/11 a 16/11/2026</small></th>
@@ -1538,115 +1616,41 @@
               <td><strong>Nova Aba Financeiro do Portal, E-mail KingHost &amp; Ajuda "?"</strong></td>
               <td>Lançamento da <strong>Nova Aba Financeiro do Portal do Cliente</strong> (<em>Cliente desde, Mensalidades Pagas no Ano e Processos em Andamento com Situação para o Cliente</em>); implantação dos balões de <strong>Ajuda Contextual ("?")</strong> em todas as telas estratégicas; ativação do e-mail institucional + DMARC na KingHost; e blindagem avançada de precisão contábil no DRE, Faturas, Contratos e Timesheet.</td>
             </tr>
+            <tr>
+              <th scope="row">Ciclo 8<br><small>25/11 a 30/11/2026</small></th>
+              <td><strong>PRs #254 a #325</strong><br><small>(69 entregas)</small></td>
+              <td><strong>Financeiro, Sigilo &amp; Carteira de Processos</strong></td>
+              <td>Pagamento e estorno com uma regra só; painéis do Financeiro mais rápidos; escolha do que o cliente vê no Portal; <strong>pauta de audiências e diligências</strong> com local; <strong>Carteira de Processos</strong> em 9 colunas (PDF e Excel); primeira versão instalável no celular.</td>
+            </tr>
+            <tr>
+              <th scope="row">Ciclo 9<br><small>04/12 a 06/12/2026</small></th>
+              <td><strong>PRs #326 a #360</strong><br><small>(35 entregas)</small></td>
+              <td><strong>Agenda em Duas Datas, Revisor &amp; Portal do Cliente</strong></td>
+              <td>Tarefa e prazo no <strong>início e no prazo fatal</strong>; papel <strong>Revisor</strong>; Portal ampliado, com relatório de processos para o cliente baixar; tabelas em cartões no celular.</td>
+            </tr>
+            <tr>
+              <th scope="row">Ciclo 10<br><small>07/12 a 21/12/2026</small></th>
+              <td><strong>PRs #361 a #387</strong><br><small>(26 entregas)</small></td>
+              <td><strong>Pedidos do Escritório &amp; Novo Acabamento</strong></td>
+              <td><strong>Tarefa privada</strong>; <strong>acordo em até 120 parcelas</strong> na Agenda com lembrete; <strong>junção de contatos duplicados</strong>; visual padronizado do notebook ao monitor grande.</td>
+            </tr>
+            <tr>
+              <th scope="row">Ciclo 11<br><small>22/12 a 30/12/2026</small></th>
+              <td><strong>PRs #389 a #407</strong><br><small>(19 entregas)</small></td>
+              <td><strong>Aplicativo no Celular, Segurança &amp; Solidez</strong></td>
+              <td>Navegação de <strong>aplicativo no celular</strong>, inclusive no Portal; mais controle de sigilo; código de abertura <strong>16 vezes menor</strong>; mais proteção para boletos, contratos e avisos.</td>
+            </tr>
           </tbody>
         </table>
       </div>
-    </section>
-
-    <!-- O QUE ESTÁ EM ANDAMENTO AGORA -->
-    <section id="em-andamento" aria-labelledby="wip-heading">
-      <div class="section-header">
-        <span class="section-eyebrow">Acompanhamento Assistido</span>
-        <h2 id="wip-heading">Frentes em Andamento neste Momento (5 Iniciativas Ativas)</h2>
-        <p>Recursos que já estão desenvolvidos e publicados em produção, encontrando-se agora em etapa de ativação assistida junto à Diretoria e à Controladoria.</p>
-      </div>
-
-      <div class="status-grid">
-        <article class="status-card in-progress">
-          <span class="status-tag tag-blue">🚀 EM PRODUÇÃO • ATIVAÇÃO COM CLIENTES</span>
-          <h3>1. Estreia Assistida da Nova Aba Financeiro do Portal</h3>
-          <p>A nova aba Financeiro do Portal já está 100% publicada em produção desde 23/11, acompanhada do guia prático elaborado para a Adriana. Estamos agora apoiando o preenchimento inicial (manual ou via importação em lote pela Snipertec) dos campos <em>"Cliente desde"</em>, <em>"Mensalidades"</em> e <em>"Situação para o cliente"</em> para a apresentação ao primeiro cliente selecionado pela Dra. Angélica.</p>
-        </article>
-
-        <article class="status-card in-progress">
-          <span class="status-tag tag-blue">🚀 MONITORAMENTO AUTOMÁTICO ATIVO</span>
-          <h3>2. Consolidação do Piloto Judit &amp; Expansão da Carteira</h3>
-          <p>Com os primeiros <strong>140 processos</strong> já sincronizados no piloto (todo o histórico de movimentações preenchido automaticamente) e o monitoramento diário da OAB/SP 417687 no Diário da Justiça (DJEN) em operação, estamos acompanhando as capturas diárias para planejar junto à Diretoria a ativação nos demais processos da carteira.</p>
-        </article>
-
-        <article class="status-card in-progress">
-          <span class="status-tag tag-blue">🚀 PRONTO PARA HOMOLOGAÇÃO INTERNA</span>
-          <h3>3. Homologação Prática do Workflow Extrajudicial</h3>
-          <p>O fluxo automatizado de 6 etapas (<em>Notificação extrajudicial → Tratativa → Envio → Retorno → Reenvio → Ação judicial</em>) já está ativo na Agenda. Após a validação prática da rotina pela Controladoria, habilitaremos também o construtor visual para criação de novos fluxos personalizados pelo próprio escritório.</p>
-        </article>
-
-        <article class="status-card in-progress">
-          <span class="status-tag tag-blue">🚀 ETAPAS P0 E P1 ENTREGUES • EXPANSÃO P2/P3</span>
-          <h3>4. Expansão da Ajuda Contextual "?" para Módulos Complementares</h3>
-          <p>Todos os módulos principais (Financeiro, Faturas, Admin, Equipe, Portal, Processos, Publicações e Agenda) já contam com os balões explicativos <strong>"?"</strong>. Na sequência contínua, estenderemos o mesmo padrão de orientação visual para as abas de GED, Contratos, Serviços e CRM.</p>
-        </article>
-
-        <article class="status-card in-progress">
-          <span class="status-tag tag-blue">🚀 GOVERNANÇA DE ENGENHARIA SNIPERTEC</span>
-          <h3>5. Mapeamento Arquitetural &amp; Aceleração de Evoluções</h3>
-          <p>Concluímos a catalogação viva das 5 camadas tecnológicas do sistema Areis (mais de 84% da plataforma documentada linha a linha com 16.090+ testes automatizados), garantindo que cada nova demanda da Diretoria seja desenvolvida com velocidade e segurança ainda maiores.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- PRÓXIMAS ETAPAS (ENGENHARIA X DECISÕES ESTRATÉGICAS) -->
-    <section id="proximos-passos" aria-labelledby="missing-heading">
-      <div class="section-header">
-        <span class="section-eyebrow">Planejamento &amp; Governança</span>
-        <h2 id="missing-heading">Próximas Etapas do Roteiro Evolutivo</h2>
-        <p>Com toda a organização operacional concluída (e-mail/DMARC, perfil das 7 assistentes, distribuição de tarefas históricas, conferência dos 631 processos e unificação de cadastros), estas são as próximas entregas técnicas e decisões estratégicas.</p>
-      </div>
-
-      <div class="two-col-backlog">
-        <!-- Coluna A: Engenharia Snipertec -->
-        <div class="backlog-column">
-          <span class="status-tag tag-blue">🔵 CRONOGRAMA TÉCNICO (SNIPERTEC)</span>
-          <h3>Próximas evoluções na fila de engenharia</h3>
-          <div class="backlog-list">
-            <div class="backlog-item">
-              <h4>1. Espelhamento Automático Externo de Backups em Nuvem (3 TB)</h4>
-              <p>Além dos backups automáticos já realizados no servidor a cada atualização, ativaremos a rotina diária de madrugada que envia uma cópia criptografada do banco de dados e dos documentos do GED para armazenamento externo dedicado em nuvem (Google Drive Corporativo 3 TB), adicionando dupla redundância geográfica.</p>
-            </div>
-            <div class="backlog-item">
-              <h4>2. Ciclo de Refinamento Financeiro (Atalho de Quitação &amp; Painéis em Alta Velocidade)</h4>
-              <p>Integração do botão rápido <em>"Marcar como pago"</em> diretamente ao motor de atualização instantânea de saldo bancário, adição da opção de estorno assistido em 1 clique e processamento dos gráficos de DRE e Fluxo de Caixa diretamente no banco de dados para máxima velocidade.</p>
-            </div>
-            <div class="backlog-item">
-              <h4>3. Seletor de Visibilidade em Andamentos Manuais para o Portal</h4>
-              <p>Inclusão da chave <em>"Visível ao cliente no Portal"</em> ao registrar um andamento manual dentro do processo (mantendo os andamentos oficiais da Judit visíveis por padrão e as anotações manuais da equipe como privadas até que a advogada deseje compartilhar).</p>
-            </div>
-            <div class="backlog-item">
-              <h4>4. Inteligência de Notificações na Edição de Compromissos</h4>
-              <p>Aperfeiçoamento dos lembretes da Agenda para que edições simples de texto em uma tarefa preservem o histórico de alertas já enviados anteriormente, evitando reenvios desnecessários.</p>
-            </div>
-          </div>
         </div>
-
-        <!-- Coluna B: Alinhamentos Estratégicos com a Diretoria -->
-        <div class="backlog-column">
-          <span class="status-tag tag-purple">🟣 DECISÕES ESTRATÉGICAS &amp; TREINAMENTO (A.REIS + SNIPERTEC)</span>
-          <h3>Próximos passos conjuntos com a Diretoria</h3>
-          <div class="backlog-list">
-            <div class="backlog-item">
-              <h4>1. Seleção do Cliente Piloto para Estreia da Nova Aba Financeiro do Portal</h4>
-              <p>Definir junto à Dra. Angélica o primeiro cliente real para validarmos a visualização executiva de <em>"Cliente desde"</em>, <em>"Mensalidades Pagas"</em> e <em>"Processos em Andamento"</em> (podendo realizar a carga inicial em lote via planilha pela Snipertec caso a equipe deseje ganhar tempo).</p>
-            </div>
-            <div class="backlog-item">
-              <h4>2. Expansão Gradual do Monitoramento Judit para o Restante da Carteira</h4>
-              <p>Com os 140 processos do piloto enriquecidos e o monitoramento diário da OAB no Diário da Justiça validado, alinhar a ativação gradual da sincronização Judit para os demais processos ativos do escritório.</p>
-            </div>
-            <div class="backlog-item">
-              <h4>3. Homologação do Fluxo Extrajudicial &amp; Liberação do Construtor de Fluxos</h4>
-              <p>Acompanhar o uso prático do workflow automático de 6 etapas pela Controladoria para, em seguida, habilitar a tela que permite ao escritório criar novos roteiros passo a passo personalizados.</p>
-            </div>
-            <div class="backlog-item">
-              <h4>4. Sessão de Treinamento Prático da Equipe nas Novas Funcionalidades</h4>
-              <p>Com todas as configurações de perfil das 7 assistentes, e-mail institucional, padronização dos 631 processos e novas telas já concluídas, realizar o treinamento prático com as colaboradoras para aproveitamento total da plataforma.</p>
-            </div>
-          </div>
-        </div>
-      </div>
+      </details></div>
     </section>
   </main>
 
   <footer class="footer">
     <strong>Snipertec Tecnologia e Automação LTDA • Parceria Estratégica A.Reis Advogados</strong><br />
-    Relatório Executivo do Contrato de Suporte e Desenvolvimento Evolutivo (01/09/2026 a 24/11/2026) • Ambiente de Apresentação Isolado.
+    Relatório de setembro a dezembro de 2026.
   </footer>
 
   <script>

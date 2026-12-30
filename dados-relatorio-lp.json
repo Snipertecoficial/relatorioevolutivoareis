@@ -3,7 +3,7 @@
     "projeto": "Plataforma Jurídica A.Reis Advogados",
     "parceiroTecnologico": "Snipertec Tecnologia e Automação LTDA",
     "urlProducao": "https://sistema.areisadvogados.com.br",
-    "relatorioGeradoEm": "2026-11-24",
+    "relatorioGeradoEm": "2026-12-30",
     "contrato": {
       "titulo": "Contrato de Prestação de Serviços – Suporte e Desenvolvimento Evolutivo",
       "contratante": "A.Reis Advogados (CNPJ 29.807.954/0001-92)",
@@ -31,7 +31,49 @@
     "processosTributariosReceitaImportados": 109,
     "processosAdministrativosDiversos": 3,
     "rotasMigradasValidacaoAtiva": 178,
-    "totalRotasApiBlindadas": 594,
-    "atualizacoesComBackupPrevioVps": "100%"
+    "totalRotasApiBlindadas": 594
+  },
+  "dezembro2026": {
+    "periodo": "2026-12-01 a 2026-12-30",
+    "pullRequestsMergeados": 80,
+    "commits": 348,
+    "faixaNumeracaoPRs": "PR #326 ao PR #407",
+    "tarefasAbertasPelaEquipe": 1133,
+    "tarefasAbertasNovembro": 786,
+    "tarefasConcluidas": 391,
+    "tarefasConcluidasNovembro": 260,
+    "pessoasDaEquipeAtivas": 12,
+    "diasComUso": 20,
+    "processosNaCarteira": 701,
+    "processosJudiciais": 580,
+    "processosAdministrativos": 115,
+    "testesAutomatizados": 18444,
+    "codigoNaAberturaMB": {
+      "antes": 4.69,
+      "depois": 0.28
+    },
+    "copiasDeSegurancaDoBanco": 38
+  },
+  "ultimos30Dias": {
+    "periodo": "2026-11-30 a 2026-12-30",
+    "entregas": 92,
+    "commits": 256,
+    "porTema": {
+      "celularEVisual": 22,
+      "agendaTarefasEPrazos": 20,
+      "portalDoCliente": 18,
+      "segurancaEDesempenho": 16,
+      "processosContatosERelatorios": 12,
+      "financeiro": 4
+    }
+  },
+  "parceria": {
+    "periodo": "2026-09-01 a 2026-12-30",
+    "entregas": 392
+  },
+  "projetoJudit": {
+    "situacao": "concluido, nao segue em 2027",
+    "andamentosGuardados": 15021,
+    "processos": 146
   }
 }

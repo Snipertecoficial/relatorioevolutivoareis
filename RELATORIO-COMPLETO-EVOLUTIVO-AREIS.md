@@ -1,6 +1,53 @@
 # Relatório Executivo de Evolução Tecnológica — A.Reis Advogados
 **Parceria Estratégica:** A.Reis Advogados & Snipertec Tecnologia e Automação LTDA  
-**Período Consolidado:** 01 de Setembro de 2026 (Início do Contrato Evolutivo) a 24 de Novembro de 2026  
+**Período Consolidado:** 01 de Setembro de 2026 (Início do Contrato Evolutivo) a 30 de Dezembro de 2026  
+**Atualização desta edição:** 30 de Novembro a 30 de Dezembro de 2026  
+
+---
+
+## Quatro meses de parceria. 392 entregas para a A.Reis Advogados.
+
+A rotina do escritório muda, e o sistema acompanha. A **Snipertec** cuida de tudo: ouve a equipe, desenvolve, testa, publica e dá suporte. Só nos **últimos 30 dias foram 92 entregas**.
+
+* **392 entregas desde setembro.** Recursos novos, melhorias, segurança e testes incorporados ao sistema.
+* **92 entregas em 30 dias.** De 30/11 a 30/12, com 256 registros de desenvolvimento.
+* **701 processos no sistema.** 70 a mais que no relatório de 24 de novembro.
+* **1.133 tarefas lançadas em dezembro.** Tarefas, prazos e compromissos: 44% a mais que em novembro.
+* **12 pessoas usando em dezembro.** A equipe do escritório trabalhando no mesmo lugar.
+* **18.444 testes automáticos.** Ajudam a manter tudo funcionando a cada mudança.
+
+### O que entregamos nos últimos 30 dias (30/11 a 30/12/2026)
+
+* **Celular e visual** (22 entregas): No celular, as listas viraram cartões, os botões ficaram fáceis de tocar e o “voltar” fecha a janela aberta. No computador, o visual foi padronizado, do notebook ao monitor grande.
+* **Agenda, tarefas e prazos** (20 entregas): Tarefa e prazo aparecem no dia do início e no do prazo fatal. Entraram o papel Revisor, a tarefa privada, a pauta de audiências e diligências com local e o acordo em até 120 parcelas, com lembrete 5 dias antes.
+* **Portal do Cliente** (18 entregas): Melhorias feitas conforme os pedidos: acesso mais simples, processos, pagamentos e documentos mais claros e relatório em PDF ou Excel para baixar. Anotações internas e processos sigilosos não aparecem.
+* **Segurança e desempenho** (16 entregas): Mais controle nos processos sigilosos, troca de senha mais segura e mais proteção para boletos e contratos. O código que o sistema carrega ao abrir ficou 16 vezes menor.
+* **Processos, contatos e relatórios** (12 entregas): Carteira de Processos em PDF e Excel, com versão para o cliente. Contatos repetidos podem ser reunidos em um só cadastro, com prévia antes de confirmar.
+* **Financeiro** (4 entregas): Parcelamento em até 120 vezes, pelo valor total ou pelo valor da parcela, com a opção de cancelar de uma vez as parcelas em aberto.
+
+### Retrospectiva: o que cada mês trouxe
+
+* **Acesso e organização** (Setembro): Login protegido por pessoa, convite do Portal por link, relatório de agenda por cliente e filtros rápidos por período.
+* **Prazos e carteira tributária** (Outubro): Acompanhamentos só em dias úteis, histórico de cada tarefa, campo Providência e 109 processos tributários importados por planilha.
+* **Relatórios, processos e financeiro** (Novembro): Relatórios em 3 cliques, cadastro de processo em 3 passos, Agenda do Escritório, pedido de nova data, financeiro no Portal, estorno de pagamentos e ajuda “?” nas telas.
+* **Pedidos do escritório, celular e Portal** (Dezembro): Agenda nas duas datas, tarefa privada, acordo e parcelamento em até 120 vezes, contatos em um só cadastro, uso no celular e as melhorias do Portal.
+
+**Trabalho realizado com a Judit:** em novembro, desenvolvemos e testamos a integração com os tribunais. Ela deixou **15.021 andamentos de 146 processos** guardados no sistema. O projeto foi concluído e o serviço não segue em 2027. As publicações da AASP continuam como sempre.
+
+### Seis serviços em um só contrato
+
+* **Sistema sob medida** (Desenvolvimento): Agenda, processos, contratos, financeiro e relatórios feitos para a rotina da A.Reis.
+* **Tudo no mesmo lugar** (Integrações): Publicações da AASP, e-mail do escritório e importação de planilhas dentro do sistema.
+* **Portal do Cliente** (Relacionamento): Um canal com a marca do escritório para processos, documentos e pagamentos.
+* **Computador e celular** (Design): Telas pensadas para cada tamanho. No celular, o sistema pode ficar na tela inicial, sem baixar em loja.
+* **Cuidado com os dados** (Segurança): Controle de quem vê o quê, proteção de processos sigilosos e cópia do banco de dados antes das atualizações.
+* **Gente que atende** (Suporte): Orientação à equipe e pedidos do dia a dia que entram no sistema como melhoria.
+
+### O que o contrato pede e o que o escritório recebeu
+
+* **Novos recursos e integrações** (✅ Cumprido): Relatórios em 3 cliques, dossiê do processo em PDF, cadastro de processo em 3 passos, financeiro no Portal, tarefa privada, acordo em parcelas e o projeto da Judit.
+* **Manutenção e cópias de segurança** (✅ Cumprido): Atualizações constantes, 18.444 testes automáticos e cópia do banco de dados antes das atualizações.
+* **Suporte à equipe** (✅ Cumprido): Importação dos processos tributários, padronização da carteira, acessos das assistentes, e-mail do escritório e guias de uso.
 
 ---
 
@@ -19,7 +66,7 @@ Em setembro de 2026, com a base fundacional do sistema jurídico (`sistema.areis
 
 ---
 
-## 2. Indicadores Executivos dos Primeiros 85 Dias
+## 2. Indicadores Executivos dos Primeiros 85 Dias (posição em 24/11/2026)
 
 Em apenas **85 dias de ciclo evolutivo**, a Snipertec conduziu uma expansão acelerada da plataforma, elevando o sistema da sua **Base Fundacional (Fase 1)** para uma **Plataforma de Inteligência Jurídica Integrada (Fase 2)**:
 
@@ -27,8 +74,8 @@ Em apenas **85 dias de ciclo evolutivo**, a Snipertec conduziu uma expansão ace
 * **140 Processos Sincronizados no Piloto Judit:** conexão direta com os tribunais (101 processos do TJSP, 38 do TRT-2 e 1 do TRF-3). Só nesses 140 processos consultados, o robô preencheu sozinho todo o histórico de **14.800 movimentações do tribunal** (média de ~105 linhas de histórico por processo) e localizou **10.511 documentos/anexos**.
 * **631 Processos da Carteira Estruturados e Padronizados:** 100% da base não-excluída organizada na nova taxonomia de 12 Áreas do Direito — composta por **519 processos judiciais (CNJ)**, **109 processos administrativos tributários** (Receita Federal) importados em outubro e 3 processos administrativos diversos (incluindo a consolidação de 279 processos Cíveis).
 * **16.090 Testes Automatizados de Qualidade (+8.120 criados no ciclo evolutivo):** bateria de testes automáticos de engenharia (9.669 na API, 2.765 no banco PostgreSQL real, 3.468 nas telas e 188 no Portal) executada antes de cada publicação.
-* **178 Rotas Atualizadas para Segurança Ativa (cobrindo 100% das 594 rotas da API):** conferência instantânea de usuário ativo no banco de dados e sigilo processual a cada clique.
-* **100% das Atualizações com Backup Prévio no Servidor:** cópia completa de segurança do banco de dados PostgreSQL realizada antes de cada atualização, com zero perda de informações.
+* **178 Rotas Atualizadas para Segurança Ativa:** conferência instantânea de usuário ativo no banco de dados e sigilo processual a cada clique.
+* **Cópia de Segurança Antes das Atualizações:** cópia do banco de dados feita no servidor antes das atualizações.
 
 ---
 
@@ -38,7 +85,7 @@ Abaixo apresentamos tudo o que foi construído nas **8 áreas do escritório**, 
 
 ---
 
-### ÁREA 1 — Alta Disponibilidade, Performance & Acesso Inteligente
+### ÁREA 1 — Desempenho & Acesso Inteligente
 *(Ciclo Setembro/2026 — PRs #4 a #16 e #248)*
 
 * **📐 Fase Fundacional (Base Inicial):** Configuração inicial dimensionada para a partida da operação e regra de segurança de login baseada no endereço de internet (IP) geral do escritório.
@@ -66,14 +113,14 @@ A Agenda recebeu automações desenhadas diretamente a partir da rotina da Dra. 
 
 ---
 
-### ÁREA 3 — Integração Empresarial com a Judit: Conexão Direta com os Tribunais
+### ÁREA 3 — Projeto Judit (trabalho realizado)
 *(Ciclo Novembro/2026 — PRs #75 a #132 e #241 — mais de 55 entregas)*
 
-* **📐 Fase Fundacional (Base Inicial):** Consulta inicial conectada à API pública governamental (DataJud/CNJ), cuja cobertura pública apresenta limitações de atualização nos tribunais estaduais e trabalhistas.
-* **🚀 Novo Padrão Entregue no Evolutivo:** Implementamos a integração empresarial completa com a **Judit**, conectando o Areis diretamente aos tribunais de todo o Brasil:
+* **📐 Fase Fundacional (Base Inicial):** Consulta inicial conectada à API pública governamental (DataJud/CNJ).
+* **🚀 Trabalho Realizado:** a integração com a **Judit** foi desenvolvida e testada em processos do escritório e deixou 15.021 andamentos de 146 processos guardados no sistema. O serviço não segue em 2027. Os recursos construídos foram:
   1. **Botão "Atualizar via Judit" em 1 Clique (PRs #79, #83, #88 a #92):** Sincroniza instantaneamente a capa oficial do tribunal (classe, assunto, vara, juiz, valor da causa e partes) e todo o histórico de andamentos, sem duplicar registros e com trava inteligente de 24h para evitar consumo repetido acidental.
-  2. **Robô de Monitoramento Diário de Processos (PRs #94, #95, #98, #100, #101, #127, #241):** Chave individual na ficha e ativação em lote na listagem para que o robô acompanhe diariamente novas movimentações nos tribunais e alimente o sistema automaticamente.
-  3. **Monitoramento Automático do Diário da Justiça (DJEN) por OAB (PRs #99, #103, #105, #106):** Captura diária de intimações eletrônicas no DJEN para as OABs cadastradas (com a OAB/SP 417687 ativa no piloto). **Arquitetura segura:** construída em módulo 100% independente, preservando intacta a integração existente com a **AASP**.
+  2. **Robô de Acompanhamento de Processos (PRs #94, #95, #98, #100, #101, #127, #241):** Recurso desenvolvido para buscar novas movimentações, com ativação individual ou em lote.
+  3. **Diário da Justiça (DJEN) por OAB (PRs #99, #103, #105, #106):** Recurso desenvolvido em módulo separado, preservando intacta a integração existente com a **AASP**.
   4. **Download Direto de Autos e Documentos do Tribunal para o GED (PRs #110, #117, #120 a #124):** O botão *"Baixar autos (Judit)"* importa os PDFs e anexos oficiais do processo no tribunal diretamente para a aba GED do Areis, com visualizador de PDF integrado no navegador.
   5. **Enriquecimento Automático de Cadastro ("Completar com Judit") (PRs #128, #129, #132):** A partir do CPF ou CNPJ na ficha do cliente, o sistema preenche automaticamente endereço, telefones, e-mails e dados cadastrais oficiais em segundos.
   6. **Painel Executivo de Governança e Custos em `Admin › Judit` (PRs #93, #96, #97, #111 a #114, #130):** Transparência total sobre cada consulta realizada, profissional solicitante, monitoramentos ativos e resumo financeiro estimado em reais (R$).
@@ -138,32 +185,13 @@ A Agenda recebeu automações desenhadas diretamente a partir da rotina da Dra. 
 
 ---
 
-## 4. Frentes em Andamento neste Momento (Acompanhamento Assistido)
+## 4. O que segue em 2027
 
-1. **Ativação Assistida da Nova Aba Financeiro do Portal com Clientes Reais:** Com a funcionalidade 100% no ar desde 23/11 e o guia operacional entregue à Controladoria, estamos apoiando o preenchimento inicial (manual ou via planilha em lote) de *"Cliente desde"*, *"Mensalidades"* e *"Situação para o cliente"* para a estreia com o cliente selecionado pela Dra. Angélica.
-2. **Consolidação do Piloto Judit & Planejamento de Expansão:** Acompanhamento diário das capturas automáticas nos 140 processos enriquecidos e na OAB/SP 417687 no Diário da Justiça (DJEN), preparando a decisão de expansão gradual para os demais processos ativos da carteira.
-3. **Homologação Prática do Workflow Extrajudicial:** Validação do fluxo de 6 etapas em produção junto à Adriana para, na sequência, liberar o construtor visual de novos fluxos personalizados.
-4. **Expansão da Ajuda Contextual ("?") para Módulos Complementares (Etapas P2 e P3):** Continuidade da adição dos balões explicativos para as abas de GED, Contratos, Serviços e CRM.
-5. **Catalogação Arquitetural Viva da Engenharia Snipertec:** Mais de 84% do código-fonte mapeado em 5 manuais técnicos auditados para acelerar continuamente as próximas entregas evolutivas.
+O escritório volta do recesso em 4 de janeiro, e o trabalho continua por aqui.
 
----
+* **Portal do Cliente** (💎 Em testes finais): As melhorias pedidas já estão no ar. Agora falta concluir os testes para receber o primeiro cliente.
+* **Mais melhorias no celular** (📱 Próximas atualizações): Uma nova rodada para a lista e a ficha de processos, a Agenda, a ficha do contato e a tela inicial.
+* **Mais uma camada de proteção** (🛡️ Segurança): Além da cópia feita antes das atualizações, uma cópia diária em nuvem externa, com dados e documentos.
+* **Atualizações contínuas** (🔄 Sempre): Melhorias gerais, acompanhamento da velocidade e novos pedidos da equipe.
 
-## 5. Próximas Etapas do Roteiro Evolutivo
-
-> **Nota de Atualização Operacional (24/11/2026):** As seguintes frentes operacionais e de higienização já foram **100% concluídas** e incorporadas às entregas realizadas:
-> * ✅ **Atualização da credencial do e-mail institucional (`tecnologia@areisadvogados.com.br`) e autenticação DMARC na KingHost**;
-> * ✅ **Ativação dos perfis e permissões das 7 assistentes** (*Aline, Barbara, Isis, Larissa, Letícia Caroline, Mariana e Sophia*) na nova central `Admin › Equipe`;
-> * ✅ **Redistribuição das tarefas históricas** (tarefas sem titular e filtro *"Ex-colaboradoras"*) e **validação do filtro "Conferir"** nos 631 processos padronizados;
-> * ✅ **Unificação e higienização de cadastros históricos duplicados** anteriores à trava automática de CPF/CNPJ.
-
-### A. Cronograma Técnico Programado (Snipertec)
-1. **Espelhamento Automático Externo de Backups em Nuvem (Google Drive 3 TB):** Ativação da rotina diária de madrugada para enviar cópia criptografada do banco de dados PostgreSQL e dos documentos do GED (MinIO) para armazenamento externo fora do servidor VPS, garantindo dupla redundância geográfica.
-2. **Refinamento Financeiro (Atalho de Quitação, Estorno e Painéis em SQL):** Integração do botão rápido *"Marcar como pago"* ao motor de atualização imediata de saldo bancário, adição do botão *"Estornar pagamento"* em 1 clique e processamento dos gráficos de DRE/Fluxo diretamente em SQL.
-3. **Seletor de Visibilidade em Andamentos Manuais para o Portal:** Inclusão da opção *"Visível ao cliente"* ao cadastrar um andamento manual na ficha do processo (mantendo andamentos da Judit visíveis por padrão e anotações manuais da equipe privadas até liberação).
-4. **Inteligência de Notificações na Edição de Compromissos:** Preservação do histórico de lembretes já enviados quando uma tarefa tiver apenas seu texto editado na Agenda.
-
-### B. Próximos Passos Conjuntos com a Diretoria (A.Reis + Snipertec)
-1. **Seleção do Cliente Piloto para Estreia da Nova Aba Financeiro do Portal:** Definir junto à Dra. Angélica o primeiro cliente real para validarmos a visualização executiva de *"Cliente desde"*, *"Mensalidades Pagas"* e *"Processos em Andamento"*.
-2. **Expansão Gradual do Monitoramento Judit para o Restante da Carteira:** Com os 140 processos do piloto enriquecidos e o monitoramento diário da OAB no DJEN validado, alinhar a ativação gradual da sincronização Judit para os demais processos ativos do escritório.
-3. **Homologação do Fluxo Extrajudicial & Liberação do Construtor de Fluxos:** Acompanhar o uso prático do workflow automático de 6 etapas pela Controladoria para, em seguida, habilitar a tela que permite ao escritório criar novos roteiros passo a passo personalizados.
-4. **Agendamento do Treinamento Prático da Equipe:** Com todas as configurações das 7 assistentes, e-mail institucional, padronização dos 631 processos e novas telas já concluídas, realizar o treinamento guiado com as colaboradoras sobre os novos recursos publicados.
+**Obrigado pela confiança, Dra. Angélica.** Em 4 de janeiro, seguimos juntos: concluir os testes do Portal, apresentar as novidades de dezembro à equipe e ouvir os próximos pedidos.
