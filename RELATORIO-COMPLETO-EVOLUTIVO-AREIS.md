@@ -7,7 +7,7 @@
 
 ## Quatro meses de parceria. 392 entregas para a A.Reis Advogados.
 
-A rotina do escritório muda, e o sistema acompanha. A **Snipertec** cuida de tudo: ouve a equipe, desenvolve, testa, publica e dá suporte. Só nos **últimos 30 dias foram 92 entregas**.
+A **Snipertec** conduz a evolução do sistema por inteiro: acompanha a rotina do escritório, propõe melhorias, desenvolve, testa, publica e dá suporte. Só nos **últimos 30 dias foram 92 entregas**.
 
 * **392 entregas desde setembro.** Recursos novos, melhorias, segurança e testes incorporados ao sistema.
 * **92 entregas em 30 dias.** De 30/11 a 30/12, com 256 registros de desenvolvimento.
@@ -18,9 +18,11 @@ A rotina do escritório muda, e o sistema acompanha. A **Snipertec** cuida de tu
 
 ### O que entregamos nos últimos 30 dias (30/11 a 30/12/2026)
 
+Em 38 delas, de visual, segurança e desempenho, a iniciativa foi da Snipertec.
+
 * **Celular e visual** (22 entregas): No celular, as listas viraram cartões, os botões ficaram fáceis de tocar e o “voltar” fecha a janela aberta. No computador, o visual foi padronizado, do notebook ao monitor grande.
 * **Agenda, tarefas e prazos** (20 entregas): Tarefa e prazo aparecem no dia do início e no do prazo fatal. Entraram o papel Revisor, a tarefa privada, a pauta de audiências e diligências com local e o acordo em até 120 parcelas, com lembrete 5 dias antes.
-* **Portal do Cliente** (18 entregas): Melhorias feitas conforme os pedidos: acesso mais simples, processos, pagamentos e documentos mais claros e relatório em PDF ou Excel para baixar. Anotações internas e processos sigilosos não aparecem.
+* **Portal do Cliente** (18 entregas): Acesso mais simples, processos, pagamentos e documentos mais claros e relatório em PDF ou Excel para baixar. Anotações internas e processos sigilosos não aparecem.
 * **Segurança e desempenho** (16 entregas): Mais controle nos processos sigilosos, troca de senha mais segura e mais proteção para boletos e contratos. O código que o sistema carrega ao abrir ficou 16 vezes menor.
 * **Processos, contatos e relatórios** (12 entregas): Carteira de Processos em PDF e Excel, com versão para o cliente. Contatos repetidos podem ser reunidos em um só cadastro, com prévia antes de confirmar.
 * **Financeiro** (4 entregas): Parcelamento em até 120 vezes, pelo valor total ou pelo valor da parcela, com a opção de cancelar de uma vez as parcelas em aberto.
@@ -30,7 +32,7 @@ A rotina do escritório muda, e o sistema acompanha. A **Snipertec** cuida de tu
 * **Acesso e organização** (Setembro): Login protegido por pessoa, convite do Portal por link, relatório de agenda por cliente e filtros rápidos por período.
 * **Prazos e carteira tributária** (Outubro): Acompanhamentos só em dias úteis, histórico de cada tarefa, campo Providência e 109 processos tributários importados por planilha.
 * **Relatórios, processos e financeiro** (Novembro): Relatórios em 3 cliques, cadastro de processo em 3 passos, Agenda do Escritório, pedido de nova data, financeiro no Portal, estorno de pagamentos e ajuda “?” nas telas.
-* **Pedidos do escritório, celular e Portal** (Dezembro): Agenda nas duas datas, tarefa privada, acordo e parcelamento em até 120 vezes, contatos em um só cadastro, uso no celular e as melhorias do Portal.
+* **Agenda, celular e Portal** (Dezembro): Agenda nas duas datas, tarefa privada, acordo e parcelamento em até 120 vezes, contatos em um só cadastro, uso no celular e as melhorias do Portal.
 
 **Trabalho realizado com a Judit:** em novembro, desenvolvemos e testamos a integração com os tribunais. Ela deixou **15.021 andamentos de 146 processos** guardados no sistema. O projeto foi concluído e o serviço não segue em 2027. As publicações da AASP continuam como sempre.
 
@@ -41,7 +43,7 @@ A rotina do escritório muda, e o sistema acompanha. A **Snipertec** cuida de tu
 * **Portal do Cliente** (Relacionamento): Um canal com a marca do escritório para processos, documentos e pagamentos.
 * **Computador e celular** (Design): Telas pensadas para cada tamanho. No celular, o sistema pode ficar na tela inicial, sem baixar em loja.
 * **Cuidado com os dados** (Segurança): Controle de quem vê o quê, proteção de processos sigilosos e cópia do banco de dados antes das atualizações.
-* **Gente que atende** (Suporte): Orientação à equipe e pedidos do dia a dia que entram no sistema como melhoria.
+* **Gente que atende** (Suporte): Orientação à equipe, guias de uso e acompanhamento do dia a dia.
 
 ### O que o contrato pede e o que o escritório recebeu
 
@@ -189,9 +191,9 @@ A Agenda recebeu automações desenhadas diretamente a partir da rotina da Dra. 
 
 O escritório volta do recesso em 4 de janeiro, e o trabalho continua por aqui.
 
-* **Portal do Cliente** (💎 Em testes finais): As melhorias pedidas já estão no ar. Agora falta concluir os testes para receber o primeiro cliente.
+* **Portal do Cliente** (💎 Em testes finais): As melhorias já estão no ar. Agora falta concluir os testes para receber o primeiro cliente.
 * **Mais melhorias no celular** (📱 Próximas atualizações): Uma nova rodada para a lista e a ficha de processos, a Agenda, a ficha do contato e a tela inicial.
 * **Mais uma camada de proteção** (🛡️ Segurança): Além da cópia feita antes das atualizações, uma cópia diária em nuvem externa, com dados e documentos.
-* **Atualizações contínuas** (🔄 Sempre): Melhorias gerais, acompanhamento da velocidade e novos pedidos da equipe.
+* **Atualizações contínuas** (🔄 Sempre): Melhorias planejadas pela Snipertec, acompanhamento da velocidade e ajustes conforme a rotina do escritório.
 
-**Obrigado pela confiança, Dra. Angélica.** Em 4 de janeiro, seguimos juntos: concluir os testes do Portal, apresentar as novidades de dezembro à equipe e ouvir os próximos pedidos.
+**Obrigado pela confiança, Dra. Angélica.** Em 4 de janeiro, seguimos juntos: concluir os testes do Portal, apresentar as novidades de dezembro à equipe e seguir com as melhorias já planejadas.
